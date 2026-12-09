@@ -1,6 +1,6 @@
-# VLSI Designing Internship
+# VLSI Designing
 
-Welcome to my VLSI Designing Internship repository!
+Welcome to my VLSI Designing repository!
 
 ## About
 This repository contains my practical work and simulations completed as part of my VLSI internship.
@@ -10,7 +10,7 @@ This repository contains my practical work and simulations completed as part of 
 
 ## Tasks Completed
 
-### Task 1: Logic Gates Simulation
+### Logic Gates Simulation
 - AND Gate
 - OR Gate
 - NOT Gate
@@ -19,7 +19,7 @@ This repository contains my practical work and simulations completed as part of 
 - XOR Gate
 - XNOR Gate
 
-### Task 2: Half Adder Simulation
+### Half Adder Simulation
 - Sum output using XOR gate
 - Carry output using AND gate
 
